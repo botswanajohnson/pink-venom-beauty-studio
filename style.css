@@ -257,3 +257,45 @@ h3 {
         font-size: 18px;
     }
 }
+
+/* Assignment 6 - Final UI/UX Improvements */
+
+/* Smooth button and navigation effects */
+.nav-link,
+.btn-pink,
+.btn-gold {
+    transition: all 0.2s ease;
+}
+
+/* Gold glow when hovering over buttons */
+.btn-pink:hover,
+.btn-gold:hover {
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.6);
+}
+
+/* Gold highlight for navigation links */
+.nav-link:hover {
+    color: var(--gold) !important;
+    text-shadow: 0 0 8px rgba(212, 175, 55, 0.5);
+}
+
+/* Make keyboard navigation easier to see */
+.nav-link:focus-visible,
+.btn-pink:focus-visible,
+.btn-gold:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .nav-link,
+    .btn-pink,
+    .btn-gold {
+        transition: none;
+    }
+
+    .service-card:hover {
+        transform: none;
+    }
+}
