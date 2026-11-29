@@ -54,6 +54,9 @@ function createHeader() {
                             data-page="services">Services</button>
                     <button class="nav-link"
                             data-page="about">About</button>
+                    <button class="nav-link"
+                            data-page="portfolio">Portfolio</button>
+     
                 </div>
 
             </div>
@@ -171,6 +174,51 @@ function showAbout() {
     `;
 }
 
+/* Portfolio page component */
+function showPortfolio() {
+    return `
+        <section>
+
+            <h2>My Web Design Portfolio</h2>
+
+            <div class="about-box">
+
+                <h3>Featured Project</h3>
+
+                <h3>Pink Venom Beauty Studio</h3>
+
+                <p>
+                    A luxury beauty studio website
+                    created using HTML, CSS,
+                    JavaScript, and Bootstrap.
+                </p>
+
+                <p>
+                    This project features reusable
+                    components, interactive navigation,
+                    and a responsive design.
+                </p>
+
+                <h3>Skills Used</h3>
+
+                <p>
+                    HTML5 | CSS3 | JavaScript |
+                    Bootstrap | UI/UX Design
+                </p>
+
+                <a class="btn btn-gold"
+                   href="https://github.com/botswanajohnson/pink-venom-beauty-studio"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View My GitHub Project
+                </a>
+
+            </div>
+
+        </section>
+    `;
+}
+
 // Footer component
 function createFooter() {
     return `
@@ -199,7 +247,10 @@ function renderPage(page) {
         app.innerHTML = showServices();
     } else if (currentPage === "about") {
         app.innerHTML = showAbout();
+    } else if (currentPage === "portfolio") {
+        app.innerHTML = showPortfolio();
     }
+
 
     // Highlight the active navigation button
     document.querySelectorAll(".nav-link").forEach(button => {
