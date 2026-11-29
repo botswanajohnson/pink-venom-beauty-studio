@@ -1,0 +1,259 @@
+
+/* Pink Venom Beauty Studio */
+/* Assignment 5 - Mini Single-Page App */
+
+/* Luxury fonts from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
+/* Website colors */
+:root {
+    --pink: #D6006D;
+    --black: #050505;
+    --gold: #D4AF37;
+    --white: #FFFFFF;
+    --card: #181818;
+}
+
+/* Main page */
+body {
+    background-color: var(--black);
+    color: var(--white);
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #111111;
+    border-bottom: 2px solid var(--gold);
+    padding: 15px 20px;
+}
+
+.navbar-brand {
+    font-family: 'Great Vibes', cursive;
+    color: var(--pink) !important;
+    font-size: 36px;
+}
+
+.nav-link {
+    font-family: 'Playfair Display', serif;
+    color: var(--white) !important;
+    font-size: 18px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--gold) !important;
+}
+
+/* Mobile navigation */
+.navbar-toggler {
+    border: 1px solid var(--gold);
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Main content area */
+#app {
+    min-height: 65vh;
+    padding: 50px 20px;
+}
+
+/* Luxury cursive headings */
+h1, h2 {
+    font-family: 'Great Vibes', cursive;
+    color: var(--pink);
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 65px;
+}
+
+h2 {
+    font-size: 50px;
+}
+
+h3 {
+    font-family: 'Great Vibes', cursive;
+    color: var(--gold);
+    font-size: 34px;
+}
+
+/* Homepage */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 75px;
+    color: var(--pink);
+    text-shadow: 1px 1px 4px #6B0035;
+}
+
+.slogan {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: var(--gold);
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+/* Section introduction */
+.section-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* Beauty service cards */
+.service-card {
+    background-color: var(--card);
+    border: 1px solid var(--gold);
+    border-radius: 15px;
+    padding: 30px 20px;
+    height: 100%;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.12);
+    transition: transform 0.2s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--pink);
+}
+
+.service-card h3 {
+    color: var(--pink);
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #EEEEEE;
+    line-height: 1.7;
+}
+
+.service-price {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Hot pink buttons */
+.btn-pink {
+    background-color: var(--pink);
+    color: var(--white);
+    border: 2px solid var(--pink);
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.btn-pink:hover {
+    background-color: #A80055;
+    border-color: #A80055;
+    color: var(--white);
+}
+
+/* Gold outline buttons */
+.btn-gold {
+    background-color: transparent;
+    color: var(--gold);
+    border: 2px solid var(--gold);
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-weight: bold;
+}
+
+.btn-gold:hover {
+    background-color: var(--gold);
+    color: var(--black);
+}
+
+/* About section */
+.about-box {
+    background-color: var(--card);
+    border: 1px solid var(--gold);
+    border-radius: 15px;
+    padding: 35px;
+    max-width: 750px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.about-box p {
+    line-height: 1.8;
+}
+
+/* Service details */
+#service-message {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* Footer */
+.footer {
+    background-color: #111111;
+    border-top: 2px solid var(--gold);
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.footer p {
+    color: var(--white);
+    margin: 5px 0;
+}
+
+.footer .footer-slogan {
+    color: var(--gold);
+    font-family: 'Great Vibes', cursive;
+    font-size: 28px;
+}
+
+/* Mobile-friendly layout */
+@media (max-width: 768px) {
+    .hero {
+        padding: 35px 10px;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    h2 {
+        font-size: 40px;
+    }
+
+    .navbar-brand {
+        font-size: 29px;
+    }
+
+    #app {
+        padding: 30px 15px;
+    }
+
+    .service-card {
+        margin-bottom: 15px;
+    }
+
+    .slogan {
+        font-size: 18px;
+    }
+}
